@@ -217,6 +217,7 @@ footer {
   width: 350px;
   height: 400px;
   object-fit: cover;
+  margin-left: 40px;
 }
 
 .art {
