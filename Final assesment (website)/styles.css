@@ -218,3 +218,53 @@ footer {
   height: 400px;
   object-fit: cover;
 }
+
+.art {
+  margin-left: 10px;
+}
+
+.horror img {
+  width: 500px;
+  height: 400px;
+  object-fit: cover;
+}
+
+.horror {
+  margin-left: 10px;
+}
+
+.rocks img {
+  width: 350px;
+  height: 400px;
+  object-fit: cover;
+}
+
+.rocks {
+  margin-left: 10px;
+}
+
+.others img {
+  width: 350px;
+  height: 400px;
+  object-fit: cover;
+}
+
+/* aesthetic section */
+.fits img {
+  width: 240px;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Stuggles section */
+.cute1 img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.cute2 img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
