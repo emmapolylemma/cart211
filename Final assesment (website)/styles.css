@@ -213,3 +213,8 @@ footer {
 }
 
 /* ART SECTION */
+.art img {
+  width: 350px;
+  height: 400px;
+  object-fit: cover;
+}
